@@ -94,8 +94,7 @@ class Loginscreen extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Text("If you don't have a account go to "),
-                    SizedBox(width: 10),
+                    Text("If you don't have a account go to"),
                     TextButton(
                       onPressed: () {
                         Navigator.pop(context);

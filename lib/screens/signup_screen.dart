@@ -120,8 +120,7 @@ class SignupScreen extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Text("If you Already have a account go to "),
-                    SizedBox(width: 10),
+                    Text("If you Already have a account go to"),
                     TextButton(
                       onPressed: () {
                         Navigator.push(
@@ -131,7 +130,7 @@ class SignupScreen extends StatelessWidget {
                           ),
                         );
                       },
-                      child: Text("SignIn"),
+                      child: Text("Login"),
                     ),
                   ],
                 ),
