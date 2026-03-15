@@ -39,6 +39,7 @@ class Loginscreen extends StatelessWidget {
                     } else if (!val.contains("@gmail.com")) {
                       return "Right the Email correct";
                     }
+                    return null;
                   },
                 ),
                 SizedBox(height: 20),
@@ -53,6 +54,7 @@ class Loginscreen extends StatelessWidget {
                     } else if (value.length < 6) {
                       return "Password should be more than 6 char";
                     }
+                    return null;
                   },
                 ),
               

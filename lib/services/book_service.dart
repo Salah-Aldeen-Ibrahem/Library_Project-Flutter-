@@ -22,9 +22,12 @@ class BookService {
  if(response.statusCode == 200){
    return BookSearch.fromJson(response.data);
  }
+ else{
  return null;
+ }
+
     }
-    on DioException catch(e){
+    on DioException {
       return null;
     }
     catch(e){
